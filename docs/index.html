@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ConspectIsland — место для учебных конспектов и совместных проектов. Собирайте материалы из файлов и фото тетрадей, читайте их и делитесь с одногруппниками.">
+    <meta name="theme-color" content="#fcfaf5">
+    <title>ConspectIsland — остров для ваших конспектов</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./landing.js"></script>
+  </head>
+  <body id="top">
+    <header class="site-header page-width">
+      <a class="wordmark" href="#top">
+        <span class="book-mark" aria-hidden="true"></span>
+        <span>Conspect<span class="wordmark-accent">Island</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Навигация по сайту">
+        <a class="nav-link" href="#how">Возможности</a>
+        <a class="button button-outline" data-auth="login" hidden>Войти</a>
+      </nav>
+    </header>
+
+    <main class="page-width">
+      <section class="hero" aria-labelledby="welcome-title">
+        <div class="hero-copy">
+          <h1 id="welcome-title">Остров для <span>ваших конспектов</span></h1>
+          <p>Собирайте учебные материалы из файлов и фото тетрадей, читайте их в одном месте и делитесь с одногруппниками.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" data-auth="register" hidden>Зарегистрироваться</a>
+            <a class="button button-outline" href="#how">Как это работает <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <img
+          class="hero-art"
+          src="./assets/island.webp"
+          srcset="./assets/island-640.webp 640w, ./assets/island.webp 984w"
+          sizes="(max-width: 760px) 100vw, 55vw"
+          width="984"
+          height="941"
+          alt="Кот читает книгу на песчаном острове под пальмой"
+          fetchpriority="high"
+        >
+      </section>
+
+      <section class="features" id="how" aria-labelledby="features-title">
+        <h2 id="features-title">От фото тетради до общего проекта</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-example feature-files" aria-hidden="true">
+              <span>TXT</span><span>MD</span><span>Фото</span>
+            </div>
+            <h3>Соберите исходники</h3>
+            <p>Добавьте текстовые файлы, Markdown и фотографии записей в один конспект.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-example feature-formula" aria-hidden="true">a² + b² = c²</div>
+            <h3>Читайте готовый конспект</h3>
+            <p>Открывайте собранный HTML с математическими формулами и возвращайтесь к исходным файлам.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-example feature-roles" aria-hidden="true">
+              <span>Редактор</span><span>Читатель</span>
+            </div>
+            <h3>Учитесь вместе</h3>
+            <p>Делитесь проектом по ссылке и решайте, кто может редактировать материалы, а кто только читать.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="start" data-auth-section aria-labelledby="start-title" hidden>
+        <h2 id="start-title">Соберите первый конспект</h2>
+        <a class="button button-primary" data-auth="register" hidden>Зарегистрироваться</a>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <span class="footer-name">ConspectIsland</span>
+      <span>Групповой проект по дисциплине «Основы проектной деятельности»</span>
+    </footer>
+  </body>
+</html>
